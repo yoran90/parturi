@@ -9,6 +9,7 @@ import Footer from '../components/footer/Footer'
 import { Link } from 'react-router-dom'
 import { GiPriceTag } from "react-icons/gi";
 import { WiDirectionUpRight } from "react-icons/wi";
+import { IoIosArrowDown } from "react-icons/io";
 
 const frequentlyQuestions = [
   {
@@ -144,6 +145,9 @@ const frequentlyQuestions = [
 const FrequentlyQuestion = () => {
 
   const [openIndex, setOpenIndex] = React.useState(null);
+  const [showAll, setShowAll] = React.useState(false);
+
+  const visibleQuestions = showAll ? frequentlyQuestions : frequentlyQuestions.slice(0, 6);
 
   return (
     <div>
@@ -163,8 +167,8 @@ const FrequentlyQuestion = () => {
       </div>
 
       {/* F&Q Content */}
-      <div className='flex flex-col px-2 md:px-6 lg:px-10 w-full mb-16'>
-        {frequentlyQuestions.map((item, index) => {
+      <div className='flex flex-col px-2 md:px-6 lg:px-10 w-full'>
+        {visibleQuestions.map((item, index) => {
           const isOpen = openIndex === index;
           return (
             <div key={index} className='flex flex-col w-full gap-3.5 mb-5 px-2 md:px-4 lg:px-6 border rounded border-[#d4dae3] py-3 text-[#071935] bg-white shadow'>
@@ -216,6 +220,27 @@ const FrequentlyQuestion = () => {
         })
         }
       </div>
+      <div className="flex justify-center px-2 md:px-6 lg:px-10  mb-12 w-full">
+                <button
+                  onClick={() => {
+                    setShowAll(!showAll);
+                    setOpenIndex(null);
+                  }}
+                  className=" py-2 w-full text-blue-600 text-sm rounded-full border transition-all duration-300 ease-in-out  hover:bg-slate-100 border-blue-600 hover:border-blue-700 "
+                >
+                  {showAll ?  
+                     <div className="flex items-center justify-center gap-2">
+                      <p>Näytä vähemmän</p>
+                      <IoIosArrowDown className="text-blue-600 rotate-180" />
+                    </div>
+                  : 
+                    <div className="flex items-center justify-center gap-2">
+                      <p>Näytä lisää kysymyksiä</p>
+                      <IoIosArrowDown className="text-blue-600" />
+                    </div>
+                  }
+                </button>
+              </div>
       <Map />
       <Footer />
 
