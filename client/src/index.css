@@ -141,8 +141,10 @@ body::-webkit-scrollbar {
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
     url("https://img.magnific.com/premium-photo/classic-barber-pole-solid-black-background-photo-with-vibrant-red-white-blue-stripe_1037875-3521.jpg?semt=ais_hybrid&w=740&q=80");
-   background-size: cover;
+
+  background-size: cover;
   background-position: center;
+  background-repeat: no-repeat;
 
   display: flex;
   flex-direction: column;
@@ -151,4 +153,17 @@ body::-webkit-scrollbar {
 
   color: white;
   text-align: center;
+}
+
+@media (min-width: 578px) {
+  .loadingImg {
+    background-image:
+      linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+      url("https://images.pexels.com/photos/16372624/pexels-photo-16372624/free-photo-of-leather-barber-armchair-comb-and-razor.jpeg");
+    background-size: auto 100%;
+      background-position: center;
+    background-repeat: no-repeat;
+    background-color: black;
+    height: 100vh;
+  }
 }

@@ -341,8 +341,8 @@ const App = () => {
   if (loading || firstHitLoading) {
     return (
       <div className="flex flex-col items-center justify-center h-screen w-full loadingImg">
-        <div className="flex flex-col items-center justify-center md:w-[80%] lg:w-[80%] text-center text-slate-200 gap-4 mb-12 font-semibold">
-          <div className="text-2xl flex items-center justify-center gap-1">Tervetuloa <p className="flex flex-col mb-7 mr-1 ml-1 items-center justify-center gap-1"> <GiRazor className="razorSidebar" /> Razor </p>  parturiin!</div>
+        <div className="flex flex-col items-center justify-center md:w-[80%] lg:w-[60%] xl:w-[50%] text-center text-slate-200 gap-4 mb-12 font-semibold">
+          <div className="text-2xl flex items-center justify-center gap-1">Tervetuloa <p className="flex flex-col mb-7 mr-1 ml-1 items-center justify-center"> <GiRazor className="razorSidebar" size={30} /> Razor </p>  parturiin!</div>
           <p>Meillä saat ammattitaitoista ja rentoa palvelua juuri sinun tyyliisi. Olipa kyseessä siisti leikkaus, uusi tyyli tai parran huolto, pidämme huolen siitä, että lähdet liikkeestä hyvillä mielin.</p>
           <p>Tervetuloa – nähdään parturissa!</p>
         </div>
@@ -350,7 +350,7 @@ const App = () => {
           <img
             src={razorLogo}
             alt="header logo"
-            className="w-full h-full rounded-full"
+            className="w-full h-full rounded-full "
           />
         </div>
 
@@ -497,6 +497,8 @@ const App = () => {
           className="
             fixed left-0 bottom-0 z-50
             w-20 
+            h-100%
+            overflow-y-scroll
             flex flex-col items-center
             gap-5
             py-5
@@ -670,6 +672,21 @@ const App = () => {
 
         }
         {/* end open hours */}
+        {/* weather world */}
+
+        {showWeatherWorld &&  (
+          <div>
+            <button onClick={() => setOpenWeatherWorldApp(true)} className={`w-9 h-9 flex items-center justify-center border-2 border-blue-700  text-white text-sm rounded-full cursor-pointer gap-2.5 bg-[#3e82ffc9] `}>
+              <TiWeatherDownpour size={24} />
+            </button>
+            {openWeatherWorldApp && (
+              <WeatherWorld onClose={() => setOpenWeatherWorldApp(false)} />
+            )
+
+            }
+          </div>
+        )}
+      {/* end weather world */}
 
         {/* cookie banner */}
         {showCookieBanner && (
@@ -695,21 +712,7 @@ const App = () => {
         </div>
       )}
       
-      {/* weather world */}
-
-        {showWeatherWorld &&  (
-          <div>
-            <button onClick={() => setOpenWeatherWorldApp(true)} className={`fixed bottom-17 left-5 border-2 border-blue-700 w-10 h-10 flex items-center justify-center  text-white text-sm rounded-full cursor-pointer gap-2.5 bg-[#3e82ffc9] `}>
-              <TiWeatherDownpour size={24} />
-            </button>
-            {openWeatherWorldApp && (
-              <WeatherWorld onClose={() => setOpenWeatherWorldApp(false)} />
-            )
-
-            }
-          </div>
-        )}
-      {/* end weather world */}
+      
 
       {/* App icon */}
         {showAppMenu && (
