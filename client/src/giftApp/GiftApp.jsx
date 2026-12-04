@@ -1,6 +1,7 @@
 import React from 'react'
 import { CgCloseO } from "react-icons/cg";
 import { FaArrowsAltV } from "react-icons/fa";
+import { GiRazor } from "react-icons/gi";
 
 const GiftApp = ({ close}) => {
   return (
@@ -8,30 +9,72 @@ const GiftApp = ({ close}) => {
       <div className='md:w-full bg-white border border-slate-300 shadow-2xl pb-6 w-[98%] max-w-xl relative rounded overflow-hidden'>
         <div className='flex flex-col items-center justify-center w-full relative'>
         <button onClick={close} className='absolute top-1 right-1 cursor-pointer'>
-          <CgCloseO className='text-2xl text-white' />
+          <CgCloseO className='text-2xl text-red-800' />
         </button>
-          <div className='flex flex-col h-62 w-full'>
-            <div className='flex items-center justify-center w-full h-52'>
-              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMtyb9KiIO6XRBm-kdpfP3m9EcIJGN1k9DEw&s" className='h-56 w-full'  />
-              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGsdMwD1uDkBr4Tpbm2-EPhrpihOERrfWRVwilBR-iD57nd4lkewHuK2MC&s=10" className='h-56 w-32 object-right giftImage' />
-            </div>
-            <div className='flex gap-5 text-white bg-black w-full items-center justify-center py-2 pr-16'>
-                <div className='flex'>
-                  <h1>20</h1>
-                  <small>€</small>
-                  <div className='w-4 h-4 ml-1 items-center justify-center flex mt-1 bg-white rounded-full'></div>
+          <div className="flex w-full px-1 py-2 overflow-x-auto snap-x- snap-mandatory scrollbar-hide gap-2">
+            <div className="w-[95%] flex-none snap-center h-62 shrink-0 rounded-md bg-black">
+              <div className="flex w-full items-center justify-center px-4 h-full">
+                <div className="flex flex-col justify-center gap-2 w-50">
+                  <h1 className="text-amber-400 border-amber-400">RAZOR PARTURI</h1>
+                  <hr className="border-white/30 w-30" />
+                  <p className="text-white text-sm">050 501 1350</p>
+                  <div className="flex flex-col text-white text-xs">
+                    <small>Vuotie 45</small>
+                    <small> 0980 Helsinki</small>
+                  </div>
+                  <div className="flex flex-col text-white text-xs">
+                    <small>Vuossari</small>
+                    <small>Kauppakeskus Columbus</small>
+                    <small>Lidlin vastapäätä</small>
+                  </div>
+                  <div className="flex flex-col text-white text-xs">
+                    <small>Ma-Pe 09-20  ●  La 09-19</small>
+                    <small> Su 10-18</small>
+                  </div>
                 </div>
-                <div className='flex'>
-                  <h1>30</h1>
-                  <small>€</small>
-                  <div className='w-4 h-4 ml-1 items-center justify-center flex mt-1 bg-white rounded-full'></div>
-                </div>
-                <div className='flex'>
-                  <h1>40</h1>
-                  <small>€</small>
-                  <div className='w-4 h-4 ml-1 items-center justify-center flex mt-1 bg-white rounded-full'></div>
+                <div className="w-[0.5px] h-full bg-white/20"></div>
+                <div className="flex flex-col w-50 items-center justify-center p-2">
+                  <div className="flex items-center text-amber-400">
+                    <img src="https://columbus.fi/wp-content/uploads/2024/02/Razor.png" alt="razor" className="w-full h-full" />
+                  </div>
+                  <p className="text-amber-400 border-b border-amber-400">LAHJAKORTTI</p>
                 </div>
               </div>
+
+            </div>
+            <div className="w-[95%] flex-none snap-center h-62 shrink-0 rounded-md bg-black">
+              <div className="flex flex-col w-full items-center justify-center p-2">
+                  <div className="flex items-center text-amber-400">
+                    <img src="https://columbus.fi/wp-content/uploads/2024/02/Razor.png" alt="razor" className="w-full h-full" />
+                  </div>
+                  <p className="text-amber-400 border-b border-amber-400">LAHJAKORTTI</p>
+                </div>
+            </div>
+            <div className="w-[95%] flex-none snap-center h-62 shrink-0 rounded-md bg-black">
+              <div className="flex flex-col justify-center ml-32 gap-2.5 w-full h-full">
+                  <h1 className="text-amber-400 border-amber-400">RAZOR PARTURI</h1>
+                  <hr className="border-white/30 w-32" />
+                  <p className="text-white text-sm">050 501 1350</p>
+                  <div className="flex flex-col text-white text-sm">
+                    <small>Vuotie 45</small>
+                    <small> 0980 Helsinki</small>
+                  </div>
+                  <div className="flex flex-col text-white text-sm whitespace-pre-line">
+                    <small>Vuossari</small>
+                    <small>Kauppakeskus Columbus</small>
+                    <small>Lidlin vastapäätä</small>
+                  </div>
+                  <div className="flex flex-col text-white text-sm">
+                    <small>Ma-Pe 09-20  ●  La 09-19</small>
+                    <small> Su 10-18</small>
+                  </div>
+                </div>
+            </div>
+            <div className="w-[95%] flex-none snap-center h-62 shrink-0 rounded-md bg-white shadow border border-slate-50">
+              
+
+            </div>
+            
           </div>          
         </div>
 

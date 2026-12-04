@@ -499,7 +499,6 @@ const App = () => {
             w-20 
             h-[90%]
             overflow-y-scroll
-            overflow-hidden
             flex flex-col items-center
             gap-5
             py-5
