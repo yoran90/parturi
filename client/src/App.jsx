@@ -497,8 +497,9 @@ const App = () => {
           className="
             fixed left-0 bottom-0 z-50
             w-20 
-            h-100%
+            h-[90%]
             overflow-y-scroll
+            overflow-hidden
             flex flex-col items-center
             gap-5
             py-5
