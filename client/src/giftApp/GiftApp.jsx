@@ -11,7 +11,7 @@ const GiftApp = ({ close}) => {
         <button onClick={close} className='absolute top-1 right-1 cursor-pointer'>
           <CgCloseO className='text-2xl text-red-800' />
         </button>
-          <div className="flex w-full px-1 py-2 overflow-x-auto snap-x- snap-mandatory scrollbar-hide gap-2">
+          <div className="flex w-full px-1 py-2 overflow-x-auto mt-5 snap-x- snap-mandatory scrollbar-hide gap-2">
             <div className="w-[95%] flex-none snap-center h-62 shrink-0 rounded-md bg-black">
               <div className="flex w-full items-center justify-center px-4 h-full">
                 <div className="flex flex-col justify-center gap-2 w-50">
@@ -79,7 +79,7 @@ const GiftApp = ({ close}) => {
         </div>
 
         {/* text */}
-        <div className='flex flex-col  w-full mt-8 px-4 gap-5 text-slate-600 text-sm leading.5'>
+        <div className='flex flex-col  w-full h-96 overflow-y-auto mt-8 px-4 gap-5 text-slate-600 text-sm leading.5'>
           <h1 className='text-2xl font-semibold text-slate-600 mb-2 flex items-center gap-1.5'>Lahjakortti <FaArrowsAltV /></h1>
           <p>🎁 Anna lahjaksi uusi tyyli ja hyvä fiilis! ✂️💈</p>
           <p>Haluatko ilahduttaa ystävää, puolisoa, perheenjäsentä tai vaikka työkaveria? Meiltä saat lahjakortin parturipalveluihin, joka sopii täydellisesti lahjaksi jokaiseen tilanteeseen.</p>
