@@ -27,7 +27,7 @@ const DiscountCard = ({ close }) => {
                           
                         </div>
                         <hr className="border-amber-400 w-full mt-2 mb-2" />
-                        <p className="text-white text-sm">Joka kuudes houstenleikkaus -50%</p>
+                        <p className="text-white text-sm">Joka kuudes hiustenleikkaus -50%</p>
                       </div>
         
                     </div>
