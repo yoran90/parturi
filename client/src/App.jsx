@@ -628,17 +628,7 @@ const App = () => {
           {/* end gift */}
 
 
-          {/* discount card */}
-          <div>
-              <button onClick={() => setOpenDiscountCard(!openDiscontCard)} className='rounded-full w-11 h-11 flex items-center justify-center'>
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfgKtmgSBzWu7IDRly-DVfQ8ax9L9lbZ2-kjE2CrCIsG0dkzWQkxAtK3tP&s=10" alt="discount card" className="w-full h-full rounded-full" />
-              </button>
-              {openDiscontCard && (
-                <DiscountCard close={() => setOpenDiscountCard(false)} />
-              )}
-            </div>
-
-          {/* end discount card */}
+          
 
           {/* email */}
           {showEmail && (
@@ -738,6 +728,18 @@ const App = () => {
 
         )}
       {/* End App icon */} 
+
+      {/* discount card */}
+          <div>
+              <button onClick={() => setOpenDiscountCard(!openDiscontCard)} className='fixed bottom-5 right-5 rounded-full w-11 h-11 flex items-center justify-center'>
+                <img src="https://img.magnific.com/free-psd/red-gold-50-percent-off-new-year-discount-sticker_530521-2271.jpg?semt=ais_hybrid&w=740&q=80" alt="discount card" className="w-full h-full rounded-full" />
+              </button>
+              {openDiscontCard && (
+                <DiscountCard close={() => setOpenDiscountCard(false)} />
+              )}
+            </div>
+
+          {/* end discount card */}
 
     </>
   )
