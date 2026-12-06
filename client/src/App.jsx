@@ -76,6 +76,8 @@ import Hours from './open-hours/Hours'
 import { TiWeatherDownpour } from "react-icons/ti";
 import WeatherWorld from './weather/WeatherWorld'
 import FrequentlyQuestion from './F&Q/FrequentlyQuestion'
+import { RiDiscountPercentFill } from "react-icons/ri";
+import DiscountCard from './discount-card/DiscountCard'
 
 
 const App = () => {
@@ -94,6 +96,7 @@ const App = () => {
   const [openCookieBanner, setOpenCookieBanner] = useState(false);
   const [openHours, setOpenHours] = useState(false);
   const [openWeatherWorldApp, setOpenWeatherWorldApp] = useState(false);
+  const [openDiscontCard, setOpenDiscountCard] = useState(false);
 
   const [openQuestion, setOpenQuestion] = useState(false);
   const [openFeedBack, setOpenFeedBack] = useState(false);
@@ -623,6 +626,19 @@ const App = () => {
 
           }
           {/* end gift */}
+
+
+          {/* discount card */}
+          <div>
+              <button onClick={() => setOpenDiscountCard(!openDiscontCard)} className='rounded-full w-11 h-11 flex items-center justify-center'>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfgKtmgSBzWu7IDRly-DVfQ8ax9L9lbZ2-kjE2CrCIsG0dkzWQkxAtK3tP&s=10" alt="discount card" className="w-full h-full rounded-full" />
+              </button>
+              {openDiscontCard && (
+                <DiscountCard close={() => setOpenDiscountCard(false)} />
+              )}
+            </div>
+
+          {/* end discount card */}
 
           {/* email */}
           {showEmail && (

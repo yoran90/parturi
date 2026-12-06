@@ -42,16 +42,13 @@ const GiftApp = ({ close}) => {
               </div>
 
             </div>
-            <div className="w-[95%] flex-none snap-center h-62 shrink-0 rounded-md bg-black">
-              <div className="flex flex-col w-full items-center justify-center p-2">
-                  <div className="flex items-center text-amber-400">
-                    <img src="https://columbus.fi/wp-content/uploads/2024/02/Razor.png" alt="razor" className="w-full h-full" />
-                  </div>
-                  <p className="text-amber-400 border-b border-amber-400">LAHJAKORTTI</p>
+            <div className="w-[95%] flex-none snap-center h-62 shrink-0 rounded-md bg-white shadow border border-slate-200">
+              <div className="flex flex-col w-full h-full items-center justify-center ">
+                  <img src="https://columbus.fi/wp-content/uploads/2024/02/Razor.png" alt="razor" className="w-50 h-full rounded-md" />
                 </div>
             </div>
-            <div className="w-[95%] flex-none snap-center h-62 shrink-0 rounded-md bg-black">
-              <div className="flex flex-col justify-center ml-32 gap-2.5 w-full h-full">
+            <div className="w-[95%] flex-none snap-center h-62 shrink-0 rounded-md bg-white shadow border border-slate-200">
+              <div className="flex flex-col justify-center ml-22 gap-2.5 w-50 h-full bg-black py-2 px-4 rounded-md">
                   <h1 className="text-amber-400 border-amber-400">RAZOR PARTURI</h1>
                   <hr className="border-white/30 w-32" />
                   <p className="text-white text-sm">050 501 1350</p>
@@ -70,10 +67,74 @@ const GiftApp = ({ close}) => {
                   </div>
                 </div>
             </div>
-            <div className="w-[95%] flex-none snap-center h-62 shrink-0 rounded-md bg-white shadow border border-slate-50">
-              
+            <div className="w-[95%] flex-none snap-center h-62 shrink-0 rounded-md bg-white shadow border border-slate-200">
+              <div className="flex w-full items-center justify-center px-4 h-full">
+                <div className="flex flex-col justify-center gap-3 w-[50%]">
+                  <h1 className="text-black">LAHJAKORTTI</h1>
+                  <div className="flex flex-col text-black text-xs">
+                    <p>Saaja</p>
+                    <hr className="border-black/40 w-32 mt-4" />
+                  </div>
+                  <div className="flex flex-col text-black text-xs">
+                    <p>Lahjakortin arvo / palvelu</p>
+                    <hr className="border-black/40 w-32 mt-4" />
+                  </div>
+                  <div className="flex flex-col text-black text-xs">
+                    <p>Voimassa asti</p>
+                    <hr className="border-black/40 w-32 mt-4" />
+                  </div>
+                  <div className="flex flex-col text-black text-xs mt-2">
+                    <p>RAZOR PARTURI</p>
+                  </div>
+                  
+                  
+                </div>
+                <div className="w-[0.5px] overflow-hidden z-50 h-full bg-black/10"></div>
+                <div className="w-[50%]">
+                  
+                  <img src="https://m.media-amazon.com/images/I/51fdC2fKJeL.jpg" alt="razor" className="-scale-x-100 rotate-55 rounded-full w-full" />
+                  
+                </div>
+              </div>
 
             </div>
+            <div className="w-[95%] flex-none snap-center h-62 shrink-0 rounded-md bg-white shadow border border-slate-200">
+              <div className="flex w-full items-center justify-center px-4 h-full">
+                <div className="flex flex-col justify-center px-4 gap-3 h-full w-[60%] border  border-slate-200 rounded-md">
+                  <h1 className="text-black">LAHJAKORTTI</h1>
+                  <div className="flex flex-col text-black text-xs">
+                    <p>Saaja</p>
+                    <hr className="border-black/40 w-32 mt-4" />
+                  </div>
+                  <div className="flex flex-col text-black text-xs">
+                    <p>Lahjakortin arvo / palvelu</p>
+                    <hr className="border-black/40 w-32 mt-4" />
+                  </div>
+                  <div className="flex flex-col text-black text-xs">
+                    <p>Voimassa asti</p>
+                    <hr className="border-black/40 w-32 mt-4" />
+                  </div>
+                  <div className="flex flex-col text-black text-xs mt-2">
+                    <p>RAZOR PARTURI</p>
+                  </div>
+                  
+                  
+                </div>
+              </div>
+
+            </div>
+            <div className="w-[95%] flex-none snap-center h-62 shrink-0 rounded-md bg-white shadow border border-slate-50">
+              <div className="flex w-full items-center justify-center px-4 h-full">
+               
+                <div className="w-[50%] border h-full items-center justify-center flex border-slate-200 rounded-md">
+                  
+                  <img src="https://m.media-amazon.com/images/I/51fdC2fKJeL.jpg" alt="razor" className="-scale-x-100 rotate-55 rounded-full w-full" />
+                  
+                </div>
+              </div>
+
+            </div>
+            
             
           </div>          
         </div>
